@@ -7,4 +7,4 @@ How did using Bootstrap utility classes and components simplify your styling pro
 It was simple to style the card for information to be centered on.
 
 In what scenarios might you choose not to use Bootstrap and write custom CSS instead?
-I would consider writing custom css if I had a smaller project or I needed my flexibity than just bootstraps.
+I would consider writing custom css if I had a smaller project.

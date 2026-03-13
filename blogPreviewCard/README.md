@@ -35,8 +35,7 @@ Approaching this project I confirmed how to place the elemnts in a grid. I use a
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
-- CSS Grid
+- Bootstraps CSS
 - Flexbox
 
 ### What I learned

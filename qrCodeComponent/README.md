@@ -34,8 +34,8 @@ Approcahing this process I wanted to ensure not to clutter my HTML document. I u
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
-- CSS Grid
+- Bootstrap CSS
+- Flexbox
 
 ### What I learned
 
