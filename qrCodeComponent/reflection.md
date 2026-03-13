@@ -1,10 +1,10 @@
 # Reflection
 
-How did using Figma designs as references affect your coding process?
-n/a
+What challenges did you face when refactoring your code to use Bootstrap?
+I was having a hard time centering my card to the middle of the page.
 
-What challenges did you encounter when aligning your code with the design specifications?
-Approcahing this process I wanted to ensure not to clutter my HTML document. I use a small number of containers to ensure all the important details were included in the project.
+How did using Bootstrap utility classes and components simplify your styling process?
+It was simple to style the card for information to be centered on.
 
-How can the feedback and community resources on Frontend Mentor help you improve as a developer?
-I believe getting feedback from other developers allows for you to grow because you can get new insights on how to solve an issue.
+In what scenarios might you choose not to use Bootstrap and write custom CSS instead?
+I would consider writing custom css if I had a smaller project or I needed my flexibity than just bootstraps.
